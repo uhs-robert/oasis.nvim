@@ -41,9 +41,11 @@ screenshots:
     ./scripts/screenshot_generator/run_with_cleanup.sh
 
 # Publish generated screenshots to the `screenshots` branch
+[confirm]
 screenshots-publish:
     ./scripts/publish_screenshots.sh
 
 # Restore assets/screenshots and assets/socials from the `screenshots` branch
+[confirm]
 screenshots-fetch:
     ./scripts/fetch_screenshots.sh
